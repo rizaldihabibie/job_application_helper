@@ -1,0 +1,205 @@
+{
+  "candidate": "test-candidate",
+  "job": "backend-engineer",
+  "kb_file": "tests/fixtures/jobs/kb_min.json",
+  "jd_file": "tests/fixtures/jobs/backend-engineer.txt",
+  "model_config": {
+    "requirement_extraction": {
+      "id": "ollama-omnicoder",
+      "provider": "ollama",
+      "model": "carstenuhlig/omnicoder-2-9b:latest"
+    },
+    "requirement_matching": {
+      "id": "ollama-omnicoder",
+      "provider": "ollama",
+      "model": "carstenuhlig/omnicoder-2-9b:latest"
+    }
+  },
+  "score": {
+    "overall": 49.0,
+    "raw_overall": 65.0,
+    "band": "weak",
+    "gated": true,
+    "gate_threshold": 0.5,
+    "gate_cap": 49.0,
+    "by_category": {
+      "certification": 100.0,
+      "experience": 100.0,
+      "skill": 12.5
+    },
+    "by_importance": {
+      "must_have": 50.0,
+      "nice_to_have": 87.5
+    },
+    "must_have_coverage": 0.3333,
+    "contributions": [
+      {
+        "requirement_id": "req-build-and-maintain-payment-apis-in-go",
+        "category": "experience",
+        "importance": "must_have",
+        "status": "met",
+        "weight": 3.0,
+        "coverage": 1.0,
+        "contribution": 3.0
+      },
+      {
+        "requirement_id": "req-experience-with-terraform-for-infrastructure-as-code",
+        "category": "skill",
+        "importance": "must_have",
+        "status": "not_met",
+        "weight": 3.0,
+        "coverage": 0.0,
+        "contribution": 0.0
+      },
+      {
+        "requirement_id": "req-must-be-authorized-to-work-in-the-eu",
+        "category": "other",
+        "importance": "must_have",
+        "status": "unknown",
+        "weight": 3.0,
+        "coverage": null,
+        "contribution": null
+      },
+      {
+        "requirement_id": "req-deploy-services-on-kubernetes-with-go",
+        "category": "skill",
+        "importance": "nice_to_have",
+        "status": "partially_met",
+        "weight": 1.0,
+        "coverage": 0.5,
+        "contribution": 0.5
+      },
+      {
+        "requirement_id": "req-own-postgresql-schema-migrations-with-zero-downtime",
+        "category": "experience",
+        "importance": "nice_to_have",
+        "status": "met",
+        "weight": 1.0,
+        "coverage": 1.0,
+        "contribution": 1.0
+      },
+      {
+        "requirement_id": "req-lead-mobile-onboarding-in-kotlin-for-100k-users",
+        "category": "experience",
+        "importance": "nice_to_have",
+        "status": "met",
+        "weight": 1.0,
+        "coverage": 1.0,
+        "contribution": 1.0
+      },
+      {
+        "requirement_id": "req-hold-an-aws-certification",
+        "category": "certification",
+        "importance": "nice_to_have",
+        "status": "met",
+        "weight": 1.0,
+        "coverage": 1.0,
+        "contribution": 1.0
+      }
+    ]
+  },
+  "assessments": [
+    {
+      "requirement_id": "req-build-and-maintain-payment-apis-in-go",
+      "status": "met",
+      "confidence": "high",
+      "matched_nodes": [
+        {
+          "node_type": "responsibility",
+          "node_id": "acme-2020-r01",
+          "supporting_text": "Built payment APIs in Go and cut latency by 30%."
+        }
+      ],
+      "reasoning": "Responsibility acme-2020-r01 shows payment APIs built in Go.",
+      "gaps": []
+    },
+    {
+      "requirement_id": "req-experience-with-terraform-for-infrastructure-as-code",
+      "status": "not_met",
+      "confidence": "high",
+      "matched_nodes": [],
+      "reasoning": "No Terraform evidence in the KB.",
+      "gaps": [
+        "No Terraform experience in the KB."
+      ]
+    },
+    {
+      "requirement_id": "req-must-be-authorized-to-work-in-the-eu",
+      "status": "unknown",
+      "confidence": "low",
+      "matched_nodes": [],
+      "reasoning": "Work authorization is not recorded in the KB.",
+      "gaps": []
+    },
+    {
+      "requirement_id": "req-deploy-services-on-kubernetes-with-go",
+      "status": "partially_met",
+      "confidence": "medium",
+      "matched_nodes": [
+        {
+          "node_type": "technology",
+          "node_id": "technology-go",
+          "supporting_text": "Built payment APIs in Go and cut latency by 30%."
+        }
+      ],
+      "reasoning": "Go is present but there is no Kubernetes evidence.",
+      "gaps": [
+        "No Kubernetes experience."
+      ]
+    },
+    {
+      "requirement_id": "req-own-postgresql-schema-migrations-with-zero-downtime",
+      "status": "met",
+      "confidence": "high",
+      "matched_nodes": [
+        {
+          "node_type": "responsibility",
+          "node_id": "acme-2020-r02",
+          "supporting_text": "Owned PostgreSQL schema migrations with zero downtime."
+        }
+      ],
+      "reasoning": "Responsibility acme-2020-r02 matches schema migrations.",
+      "gaps": []
+    },
+    {
+      "requirement_id": "req-lead-mobile-onboarding-in-kotlin-for-100k-users",
+      "status": "met",
+      "confidence": "high",
+      "matched_nodes": [
+        {
+          "node_type": "responsibility",
+          "node_id": "globex-2022-r01",
+          "supporting_text": "Led mobile onboarding in Kotlin for 100K+ users."
+        }
+      ],
+      "reasoning": "Responsibility globex-2022-r01 matches mobile onboarding.",
+      "gaps": []
+    },
+    {
+      "requirement_id": "req-hold-an-aws-certification",
+      "status": "met",
+      "confidence": "high",
+      "matched_nodes": [
+        {
+          "node_type": "certification",
+          "node_id": "certification-1",
+          "supporting_text": "AWS Certified Developer - Amazon (2021)"
+        }
+      ],
+      "reasoning": "Certification-1 is an AWS certification.",
+      "gaps": []
+    }
+  ],
+  "strengths": [
+    "Build and maintain payment APIs in Go. — Built payment APIs in Go and cut latency by 30%.",
+    "Hold an AWS certification. — AWS Certified Developer - Amazon (2021)",
+    "Lead mobile onboarding in Kotlin for 100K+ users. — Led mobile onboarding in Kotlin for 100K+ users.",
+    "Own PostgreSQL schema migrations with zero downtime. — Owned PostgreSQL schema migrations with zero downtime."
+  ],
+  "gaps": [
+    "Not met: Experience with Terraform for infrastructure as code. — No Terraform experience in the KB.",
+    "Partially met: Deploy services on Kubernetes with Go. — No Kubernetes experience."
+  ],
+  "generated_at": "2026-11-30T00:00:00Z",
+  "path_used": "extract=ai,match=ai"
+}

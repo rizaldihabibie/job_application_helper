@@ -1,0 +1,82 @@
+{
+  "candidate_name": "Jordan Lee",
+  "sections": [
+    {
+      "label": "Summary",
+      "kind": "summary",
+      "start_line": 3,
+      "end_line": 4
+    },
+    {
+      "label": "Work History",
+      "kind": "experience",
+      "start_line": 5,
+      "end_line": 17
+    },
+    {
+      "label": "Education",
+      "kind": "education",
+      "start_line": 18,
+      "end_line": 19
+    },
+    {
+      "label": "Certifications",
+      "kind": "certifications",
+      "start_line": 20,
+      "end_line": 21
+    },
+    {
+      "label": "Projects",
+      "kind": "projects",
+      "start_line": 22,
+      "end_line": 24
+    },
+    {
+      "label": "Technologies",
+      "kind": "technologies",
+      "start_line": 25,
+      "end_line": 28
+    }
+  ],
+  "experiences": [
+    {
+      "start_line": 6,
+      "end_line": 11,
+      "header_line": 6,
+      "title": "Staff Software Engineer",
+      "company": "Northwind Systems",
+      "start_date": "01/2021",
+      "end_date": "03/2024",
+      "location": "Seattle, WA",
+      "section_label": "Work History > Northwind Systems"
+    },
+    {
+      "start_line": 12,
+      "end_line": 15,
+      "header_line": 12,
+      "title": "Senior Software Engineer",
+      "company": "Contoso Cloud",
+      "start_date": "06/2018",
+      "end_date": "12/2020",
+      "location": "Remote",
+      "section_label": "Work History > Contoso Cloud"
+    },
+    {
+      "start_line": 16,
+      "end_line": 17,
+      "header_line": 16,
+      "title": "Software Engineer",
+      "company": "Fabrikam Data",
+      "start_date": "07/2016",
+      "end_date": "05/2018",
+      "location": null,
+      "section_label": "Work History > Fabrikam Data"
+    }
+  ],
+  "source_file": "cv_second_layout.txt",
+  "path_used": "ai",
+  "fallback_reason": null,
+  "warnings": [
+    "extended trailing 'Technologies' end_line 27 -> 28"
+  ]
+}

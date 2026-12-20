@@ -1,0 +1,59 @@
+{
+  "candidate": "rizaldi-habibie",
+  "job": "senior-backend-engineer",
+  "kb_file": "data/career/career_knowledge_base.json",
+  "jd_file": "data/jobs/senior-backend-engineer.txt",
+  "model_config": {
+    "requirement_extraction": {
+      "id": "ollama-omnicoder",
+      "provider": "ollama",
+      "model": "carstenuhlig/omnicoder-2-9b:latest"
+    },
+    "requirement_matching": {
+      "id": "ollama-omnicoder",
+      "provider": "ollama",
+      "model": "carstenuhlig/omnicoder-2-9b:latest"
+    }
+  },
+  "score": {
+    "overall": 82.5,
+    "raw_overall": 82.5,
+    "band": "strong",
+    "gated": false,
+    "gate_threshold": 0.5,
+    "gate_cap": 49.0,
+    "by_category": {"domain": 100.0},
+    "by_importance": {"must_have": 100.0},
+    "must_have_coverage": 1.0,
+    "contributions": [
+      {
+        "requirement_id": "req-centralized-auth-oauth2",
+        "weight": 3.0,
+        "coverage": 1.0,
+        "contribution": 3.0
+      }
+    ]
+  },
+  "assessments": [
+    {
+      "requirement_id": "req-centralized-auth-oauth2",
+      "status": "met",
+      "confidence": "high",
+      "matched_nodes": [
+        {
+          "node_type": "responsibility",
+          "node_id": "pos-malaysia-2024-r04",
+          "supporting_text": "Led the implementation and deep customization of WSO2 Identity Server (v7) as a centralized OAuth2 / identity provider across applications, standardizing authentication and authorization."
+        }
+      ],
+      "reasoning": "Responsibility pos-malaysia-2024-r04 describes implementing WSO2 Identity Server as a centralized OAuth2 identity provider.",
+      "gaps": []
+    }
+  ],
+  "strengths": [
+    "Meets centralized authentication (OAuth2/OIDC) with WSO2 Identity Server."
+  ],
+  "gaps": [],
+  "generated_at": "2026-11-29T00:00:00Z",
+  "path_used": "extract=ai,match=ai"
+}

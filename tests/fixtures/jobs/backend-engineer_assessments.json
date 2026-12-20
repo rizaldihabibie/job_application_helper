@@ -1,0 +1,105 @@
+{
+  "candidate": "test-candidate",
+  "job": "backend-engineer",
+  "requirements_file": "tests/fixtures/jobs/backend-engineer_requirements.json",
+  "kb_file": "tests/fixtures/jobs/kb_min.json",
+  "requirements_sha256": "0c114eed03bbf0b450110c4c1b6dd9f2048f0b8f031ff8f9724d5619d586e0de",
+  "kb_sha256": "fb51d81a5361b7cdf569cc1da3fc256e6559d5cc7753be70b04c230fb752b9ac",
+  "resolved_model": {
+    "id": "ollama-omnicoder",
+    "provider": "ollama",
+    "model": "carstenuhlig/omnicoder-2-9b:latest"
+  },
+  "assessments": [
+    {
+      "requirement_id": "req-build-and-maintain-payment-apis-in-go",
+      "status": "met",
+      "confidence": "high",
+      "matched_nodes": [
+        {
+          "node_type": "responsibility",
+          "node_id": "acme-2020-r01",
+          "supporting_text": "Built payment APIs in Go and cut latency by 30%."
+        }
+      ],
+      "reasoning": "Responsibility acme-2020-r01 shows payment APIs built in Go.",
+      "gaps": []
+    },
+    {
+      "requirement_id": "req-experience-with-terraform-for-infrastructure-as-code",
+      "status": "not_met",
+      "confidence": "high",
+      "matched_nodes": [],
+      "reasoning": "No Terraform evidence in the KB.",
+      "gaps": [
+        "No Terraform experience in the KB."
+      ]
+    },
+    {
+      "requirement_id": "req-must-be-authorized-to-work-in-the-eu",
+      "status": "unknown",
+      "confidence": "low",
+      "matched_nodes": [],
+      "reasoning": "Work authorization is not recorded in the KB.",
+      "gaps": []
+    },
+    {
+      "requirement_id": "req-deploy-services-on-kubernetes-with-go",
+      "status": "partially_met",
+      "confidence": "medium",
+      "matched_nodes": [
+        {
+          "node_type": "technology",
+          "node_id": "technology-go",
+          "supporting_text": "Built payment APIs in Go and cut latency by 30%."
+        }
+      ],
+      "reasoning": "Go is present but there is no Kubernetes evidence.",
+      "gaps": [
+        "No Kubernetes experience."
+      ]
+    },
+    {
+      "requirement_id": "req-own-postgresql-schema-migrations-with-zero-downtime",
+      "status": "met",
+      "confidence": "high",
+      "matched_nodes": [
+        {
+          "node_type": "responsibility",
+          "node_id": "acme-2020-r02",
+          "supporting_text": "Owned PostgreSQL schema migrations with zero downtime."
+        }
+      ],
+      "reasoning": "Responsibility acme-2020-r02 matches schema migrations.",
+      "gaps": []
+    },
+    {
+      "requirement_id": "req-lead-mobile-onboarding-in-kotlin-for-100k-users",
+      "status": "met",
+      "confidence": "high",
+      "matched_nodes": [
+        {
+          "node_type": "responsibility",
+          "node_id": "globex-2022-r01",
+          "supporting_text": "Led mobile onboarding in Kotlin for 100K+ users."
+        }
+      ],
+      "reasoning": "Responsibility globex-2022-r01 matches mobile onboarding.",
+      "gaps": []
+    },
+    {
+      "requirement_id": "req-hold-an-aws-certification",
+      "status": "met",
+      "confidence": "high",
+      "matched_nodes": [
+        {
+          "node_type": "certification",
+          "node_id": "certification-1",
+          "supporting_text": "AWS Certified Developer - Amazon (2021)"
+        }
+      ],
+      "reasoning": "Certification-1 is an AWS certification.",
+      "gaps": []
+    }
+  ]
+}

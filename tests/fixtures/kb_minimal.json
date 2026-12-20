@@ -1,0 +1,72 @@
+{
+  "profile": {
+    "name": "Rizaldi Habibie",
+    "headline": "Backend Engineer",
+    "professional_summary": "Backend engineer with experience building integration services.",
+    "years_of_experience": null,
+    "primary_focus": [],
+    "preferred_roles": []
+  },
+  "experiences": [
+    {
+      "id": "pos-malaysia-2024",
+      "company": "POS Malaysia",
+      "title": "Fullstack Software Developer",
+      "start_date": "Nov 2024",
+      "end_date": null,
+      "location": "Kuala Lumpur, Malaysia",
+      "responsibilities": [
+        {
+          "id": "pos-malaysia-2024-r01",
+          "description": "Maintained enterprise integration services.",
+          "skills": ["System Integration"],
+          "evidence": [
+            {
+              "source": "cv",
+              "source_file": "cv_normalized_rizaldi-habibie.txt",
+              "section": "Experiences > POS Malaysia",
+              "original_text": "Maintained enterprise integration services."
+            }
+          ]
+        }
+      ],
+      "technologies": ["Apache Camel"],
+      "evidence": []
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-system-integration",
+      "name": "System Integration",
+      "category": null,
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_normalized_rizaldi-habibie.txt",
+          "original_text": "Maintained enterprise integration services."
+        }
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "id": "pos-malaysia-2024-a01",
+      "experience_id": "pos-malaysia-2024",
+      "description": "Improved onboarding success rates by 25%.",
+      "source_responsibility_id": "pos-malaysia-2024-r01",
+      "skills": [],
+      "evidence": []
+    }
+  ],
+  "projects": [],
+  "education": [],
+  "certifications": [],
+  "themes": [
+    {
+      "id": "theme-enterprise-integration",
+      "name": "Enterprise Integration",
+      "description": "Building and maintaining integration platforms.",
+      "evidence": []
+    }
+  ]
+}

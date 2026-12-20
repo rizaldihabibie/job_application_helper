@@ -1,0 +1,196 @@
+{
+  "source_file": "cv_normalized_alex-doe.txt",
+  "candidate_name": "Alex Doe",
+  "path_used": "ai",
+  "fallback_reason": null,
+  "warnings": [],
+  "sections": [
+    {
+      "label": "Professional Summary",
+      "kind": "summary",
+      "start_line": 3,
+      "end_line": 4
+    },
+    {
+      "label": "Work History",
+      "kind": "experience",
+      "start_line": 5,
+      "end_line": 12
+    },
+    {
+      "label": "Education",
+      "kind": "education",
+      "start_line": 13,
+      "end_line": 14
+    },
+    {
+      "label": "Certifications",
+      "kind": "certifications",
+      "start_line": 15,
+      "end_line": 16
+    },
+    {
+      "label": "Projects",
+      "kind": "projects",
+      "start_line": 17,
+      "end_line": 19
+    },
+    {
+      "label": "Technologies",
+      "kind": "technologies",
+      "start_line": 20,
+      "end_line": 21
+    }
+  ],
+  "experiences": [
+    {
+      "id": "acme-corp-2020",
+      "title": "Senior Backend Engineer",
+      "company": "Acme Corp",
+      "start_date": "Jan 2020",
+      "end_date": "Present",
+      "location": "Remote",
+      "section_label": "Work History > Acme Corp",
+      "company_description": "Acme Corp is a company",
+      "start_line": 6,
+      "end_line": 10,
+      "raw_text": "Senior Backend Engineer Acme Corp Jan 2020–Present\nRemote\nAcme Corp builds widgets\n- Built APIs with Python and FastAPI.\n- Led a migration to Go.",
+      "responsibilities": [
+        {
+          "id": "acme-corp-2020-r01",
+          "description": "Built APIs with Python and FastAPI.",
+          "evidence": [
+            {
+              "source": "cv",
+              "source_file": "cv_normalized_alex-doe.txt",
+              "section": "Work History > Acme Corp",
+              "original_text": "- Built APIs with Python and FastAPI."
+            }
+          ]
+        },
+        {
+          "id": "acme-corp-2020-r02",
+          "description": "Led a migration to Go.",
+          "evidence": [
+            {
+              "source": "cv",
+              "source_file": "cv_normalized_alex-doe.txt",
+              "section": "Work History > Acme Corp",
+              "original_text": "- Led a migration to Go."
+            }
+          ]
+        }
+      ],
+      "technologies": [],
+      "field_sources": {
+        "company": "deterministic",
+        "title": "deterministic",
+        "responsibilities": "generic"
+      }
+    },
+    {
+      "id": "beta-ltd-2017",
+      "title": "Backend Engineer",
+      "company": "Beta Ltd",
+      "start_date": "2017",
+      "end_date": "2019",
+      "location": null,
+      "section_label": "Work History > Beta Ltd",
+      "company_description": null,
+      "start_line": 11,
+      "end_line": 12,
+      "raw_text": "Backend Engineer Beta Ltd 2017–2019\n- Maintained a Django monolith.",
+      "responsibilities": [
+        {
+          "id": "beta-ltd-2017-r01",
+          "description": "Maintained a Django monolith.",
+          "evidence": [
+            {
+              "source": "cv",
+              "source_file": "cv_normalized_alex-doe.txt",
+              "section": "Work History > Beta Ltd",
+              "original_text": "- Maintained a Django monolith."
+            }
+          ]
+        }
+      ],
+      "technologies": [],
+      "field_sources": {
+        "company": "deterministic",
+        "title": "deterministic",
+        "responsibilities": "generic"
+      }
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. Computer Science",
+      "institution": "Example University",
+      "country": null,
+      "start_year": 2013,
+      "end_year": 2017,
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_normalized_alex-doe.txt",
+          "section": "Education",
+          "original_text": "B.Sc. Computer Science Example University 2013–2017"
+        }
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer",
+      "issuer": "Amazon",
+      "year": 2021,
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_normalized_alex-doe.txt",
+          "section": "Certifications",
+          "original_text": "AWS Certified Developer Amazon 2021"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-internal-dashboard",
+      "name": "Internal Dashboard",
+      "description": "Built a dashboard with React.",
+      "technologies": [
+        "React"
+      ],
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_normalized_alex-doe.txt",
+          "section": "Projects",
+          "original_text": "Internal Dashboard"
+        }
+      ]
+    }
+  ],
+  "technology_groups": [
+    {
+      "label": "Languages",
+      "items": [
+        "Python",
+        "Go"
+      ],
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_normalized_alex-doe.txt",
+          "section": "Technologies",
+          "original_text": "Languages : Python, Go"
+        }
+      ]
+    }
+  ],
+  "technologies": [
+    "Python",
+    "Go"
+  ]
+}

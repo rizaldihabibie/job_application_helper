@@ -1,0 +1,118 @@
+{
+  "job_title": "Backend Engineer",
+  "company": "Acme",
+  "source_file": "backend-engineer.txt",
+  "requirements": [
+    {
+      "text": "Build and maintain payment APIs in Go.",
+      "category": "experience",
+      "importance": "must_have",
+      "keywords": [],
+      "evidence": [
+        {
+          "source": "jd",
+          "source_file": "backend-engineer.txt",
+          "section": "Requirements",
+          "original_text": "Build and maintain payment APIs in Go."
+        }
+      ],
+      "id": "req-build-and-maintain-payment-apis-in-go"
+    },
+    {
+      "text": "Experience with Terraform for infrastructure as code.",
+      "category": "skill",
+      "importance": "must_have",
+      "keywords": [],
+      "evidence": [
+        {
+          "source": "jd",
+          "source_file": "backend-engineer.txt",
+          "section": "Requirements",
+          "original_text": "Experience with Terraform for infrastructure as code."
+        }
+      ],
+      "id": "req-experience-with-terraform-for-infrastructure-as-code"
+    },
+    {
+      "text": "Must be authorized to work in the EU.",
+      "category": "other",
+      "importance": "must_have",
+      "keywords": [],
+      "evidence": [
+        {
+          "source": "jd",
+          "source_file": "backend-engineer.txt",
+          "section": "Requirements",
+          "original_text": "Must be authorized to work in the EU."
+        }
+      ],
+      "id": "req-must-be-authorized-to-work-in-the-eu"
+    },
+    {
+      "text": "Deploy services on Kubernetes with Go.",
+      "category": "skill",
+      "importance": "nice_to_have",
+      "keywords": [],
+      "evidence": [
+        {
+          "source": "jd",
+          "source_file": "backend-engineer.txt",
+          "section": "Requirements",
+          "original_text": "Deploy services on Kubernetes with Go."
+        }
+      ],
+      "id": "req-deploy-services-on-kubernetes-with-go"
+    },
+    {
+      "text": "Own PostgreSQL schema migrations with zero downtime.",
+      "category": "experience",
+      "importance": "nice_to_have",
+      "keywords": [],
+      "evidence": [
+        {
+          "source": "jd",
+          "source_file": "backend-engineer.txt",
+          "section": "Requirements",
+          "original_text": "Own PostgreSQL schema migrations with zero downtime."
+        }
+      ],
+      "id": "req-own-postgresql-schema-migrations-with-zero-downtime"
+    },
+    {
+      "text": "Lead mobile onboarding in Kotlin for 100K+ users.",
+      "category": "experience",
+      "importance": "nice_to_have",
+      "keywords": [],
+      "evidence": [
+        {
+          "source": "jd",
+          "source_file": "backend-engineer.txt",
+          "section": "Requirements",
+          "original_text": "Lead mobile onboarding in Kotlin for 100K+ users."
+        }
+      ],
+      "id": "req-lead-mobile-onboarding-in-kotlin-for-100k-users"
+    },
+    {
+      "text": "Hold an AWS certification.",
+      "category": "certification",
+      "importance": "nice_to_have",
+      "keywords": [],
+      "evidence": [
+        {
+          "source": "jd",
+          "source_file": "backend-engineer.txt",
+          "section": "Requirements",
+          "original_text": "Hold an AWS certification."
+        }
+      ],
+      "id": "req-hold-an-aws-certification"
+    }
+  ],
+  "jd_sha256": "7a886a094b744a62532036dc31debe8362674fe5da71571deec45ede15340f0d",
+  "resolved_model": {
+    "id": "ollama-omnicoder",
+    "provider": "ollama",
+    "model": "carstenuhlig/omnicoder-2-9b:latest"
+  }
+}

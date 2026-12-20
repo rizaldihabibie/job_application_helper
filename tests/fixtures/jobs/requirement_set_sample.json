@@ -1,0 +1,22 @@
+{
+  "job_title": "Senior Backend Engineer",
+  "company": "Acme",
+  "source_file": "senior-backend-engineer.txt",
+  "requirements": [
+    {
+      "id": "req-centralized-auth-oauth2",
+      "text": "Experience implementing centralized authentication and authorization (OAuth2/OIDC).",
+      "category": "domain",
+      "importance": "must_have",
+      "keywords": ["OAuth2", "identity provider", "authentication"],
+      "evidence": [
+        {
+          "source": "jd",
+          "source_file": "senior-backend-engineer.txt",
+          "section": "Requirements",
+          "original_text": "Experience implementing centralized authentication and authorization (OAuth2/OIDC)"
+        }
+      ]
+    }
+  ]
+}

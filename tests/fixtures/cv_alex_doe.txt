@@ -1,0 +1,21 @@
+Alex Doe
+alex@example.com
+Professional Summary
+Backend engineer with 5 years of experience building reliable APIs.
+Work History
+Senior Backend Engineer Acme Corp Jan 2020–Present
+Remote
+Acme Corp builds widgets
+- Built APIs with Python and FastAPI.
+- Led a migration to Go.
+Backend Engineer Beta Ltd 2017–2019
+- Maintained a Django monolith.
+Education
+B.Sc. Computer Science Example University 2013–2017
+Certifications
+AWS Certified Developer Amazon 2021
+Projects
+Internal Dashboard
+- Built a dashboard with React.
+Technologies
+Languages : Python, Go

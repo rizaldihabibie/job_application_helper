@@ -1,0 +1,204 @@
+{
+  "profile": {
+    "name": "Test Candidate",
+    "headline": "Backend Engineer",
+    "professional_summary": "Backend engineer focused on payments and reliability."
+  },
+  "experiences": [
+    {
+      "id": "acme-2020",
+      "company": "Acme",
+      "title": "Backend Engineer",
+      "start_date": "Jan 2020",
+      "end_date": "Dec 2021",
+      "location": "Remote",
+      "technologies": ["Go", "PostgreSQL"],
+      "responsibilities": [
+        {
+          "id": "acme-2020-r01",
+          "description": "Built payment APIs in Go.",
+          "skills": ["API Design"],
+          "technologies": ["Go", "PostgreSQL"],
+          "themes": ["Payments"],
+          "achievements": ["Cut latency by 30%"],
+          "evidence": [
+            {
+              "source": "cv",
+              "source_file": "cv_normalized_test-candidate.txt",
+              "section": "Experience > Acme",
+              "original_text": "Built payment APIs in Go and cut latency by 30%."
+            }
+          ]
+        },
+        {
+          "id": "acme-2020-r02",
+          "description": "Owned PostgreSQL schema migrations.",
+          "skills": ["Database Design"],
+          "technologies": ["PostgreSQL"],
+          "themes": ["Reliability"],
+          "achievements": [],
+          "evidence": [
+            {
+              "source": "cv",
+              "source_file": "cv_normalized_test-candidate.txt",
+              "section": "Experience > Acme",
+              "original_text": "Owned PostgreSQL schema migrations with zero downtime."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_normalized_test-candidate.txt",
+          "section": "Experience > Acme",
+          "original_text": "Acme | Backend Engineer Jan 2020 - Dec 2021"
+        }
+      ]
+    },
+    {
+      "id": "globex-2022",
+      "company": "Globex",
+      "title": "Senior Software Engineer",
+      "start_date": "Jan 2022",
+      "end_date": "Present",
+      "location": null,
+      "technologies": ["Kotlin"],
+      "responsibilities": [
+        {
+          "id": "globex-2022-r01",
+          "description": "Led mobile onboarding for 100K users.",
+          "skills": ["Onboarding"],
+          "technologies": ["Kotlin"],
+          "themes": ["User Onboarding"],
+          "achievements": ["Enabled 100K+ user registrations"],
+          "evidence": [
+            {
+              "source": "cv",
+              "source_file": "cv_normalized_test-candidate.txt",
+              "section": "Experience > Globex",
+              "original_text": "Led mobile onboarding in Kotlin for 100K+ users."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_normalized_test-candidate.txt",
+          "section": "Experience > Globex",
+          "original_text": "Globex | Senior Software Engineer Jan 2022 - Present"
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-api-design",
+      "name": "API Design",
+      "category": "engineering",
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_normalized_test-candidate.txt",
+          "section": "Experience > Acme",
+          "original_text": "Built payment APIs in Go and cut latency by 30%."
+        }
+      ]
+    },
+    {
+      "id": "skill-onboarding",
+      "name": "Onboarding",
+      "category": null,
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_normalized_test-candidate.txt",
+          "section": "Experience > Globex",
+          "original_text": "Led mobile onboarding in Kotlin for 100K+ users."
+        }
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "id": "acme-2020-a01",
+      "experience_id": "acme-2020",
+      "description": "Cut latency by 30%",
+      "source_responsibility_id": "acme-2020-r01",
+      "skills": ["API Design"],
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_normalized_test-candidate.txt",
+          "section": "Experience > Acme",
+          "original_text": "Built payment APIs in Go and cut latency by 30%."
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-ledger",
+      "name": "Ledger",
+      "description": "Double-entry ledger service.",
+      "project_type": "side",
+      "technologies": ["Go", "SQLite"],
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_normalized_test-candidate.txt",
+          "section": "Projects",
+          "original_text": "Built a double-entry ledger service in Go with SQLite."
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "BSc Computer Science",
+      "institution": "Test University",
+      "country": "ID",
+      "start_year": 2015,
+      "end_year": 2019,
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_normalized_test-candidate.txt",
+          "section": "Education",
+          "original_text": "BSc Computer Science, Test University, 2015-2019"
+        }
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Developer",
+      "issuer": "Amazon",
+      "year": 2021,
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_normalized_test-candidate.txt",
+          "section": "Certifications",
+          "original_text": "AWS Certified Developer - Amazon (2021)"
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "id": "theme-payments",
+      "name": "Payments",
+      "description": "Payment systems",
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_normalized_test-candidate.txt",
+          "section": "Experience > Acme",
+          "original_text": "Built payment APIs in Go and cut latency by 30%."
+        }
+      ]
+    }
+  ]
+}

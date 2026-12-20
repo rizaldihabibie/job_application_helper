@@ -1,0 +1,95 @@
+[
+  {
+    "key": "acme-corp-2020:Built APIs with Python and FastAPI.",
+    "experience_id": "acme-corp-2020",
+    "company": "Acme Corp",
+    "title": "Senior Backend Engineer",
+    "responsibility": {
+      "description": "Built APIs with Python and FastAPI.",
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_normalized_alex-doe.txt",
+          "section": "Work History > Acme Corp",
+          "original_text": "- Built APIs with Python and FastAPI."
+        }
+      ]
+    },
+    "semantics": {
+      "skills": [
+        "API Development",
+        "Backend Development"
+      ],
+      "technologies": [
+        "FastAPI",
+        "Python"
+      ],
+      "achievement": "Improved API latency by 20%",
+      "themes": [
+        "Backend Development"
+      ]
+    }
+  },
+  {
+    "key": "acme-corp-2020:Led a migration to Go.",
+    "experience_id": "acme-corp-2020",
+    "company": "Acme Corp",
+    "title": "Senior Backend Engineer",
+    "responsibility": {
+      "description": "Led a migration to Go.",
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_normalized_alex-doe.txt",
+          "section": "Work History > Acme Corp",
+          "original_text": "- Led a migration to Go."
+        }
+      ]
+    },
+    "semantics": {
+      "skills": [
+        "System Modernization"
+      ],
+      "technologies": [
+        "Go"
+      ],
+      "achievement": null,
+      "themes": [
+        "System Modernization",
+        "Backend Development"
+      ]
+    }
+  },
+  {
+    "key": "beta-ltd-2017:Maintained a Django monolith.",
+    "experience_id": "beta-ltd-2017",
+    "company": "Beta Ltd",
+    "title": "Backend Engineer",
+    "responsibility": {
+      "description": "Maintained a Django monolith.",
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_normalized_alex-doe.txt",
+          "section": "Work History > Beta Ltd",
+          "original_text": "- Maintained a Django monolith."
+        }
+      ]
+    },
+    "semantics": {
+      "skills": [
+        "Backend Development"
+      ],
+      "technologies": [
+        "Django"
+      ],
+      "achievement": [
+        "Reduced deploy time by 30%",
+        "Reduced deploy time by 30%"
+      ],
+      "themes": [
+        "Production Reliability"
+      ]
+    }
+  }
+]

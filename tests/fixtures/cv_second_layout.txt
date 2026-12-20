@@ -1,0 +1,28 @@
+Jordan Lee
+jordan.lee@example.com | +1 555 0100 | linkedin.com/in/jordanlee
+Summary
+Software engineer with 7 years of experience designing distributed systems and developer platforms.
+Work History
+Staff Software Engineer Northwind Systems 01/2021 – 03/2024
+Seattle, WA
+Northwind Systems is an observability platform company
+- Designed a multi-tenant metrics pipeline handling 2M events per minute.
+- Led a team of four engineers and mentored two interns.
+- Reduced infrastructure cost by 18% through workload consolidation.
+Senior Software Engineer Contoso Cloud 06/2018 – 12/2020
+Remote
+- Built a self-service deployment platform used by 40 teams.
+- Migrated 120 services from VMs to Kubernetes.
+Software Engineer Fabrikam Data 07/2016 – 05/2018
+- Developed ETL jobs for a retail analytics warehouse.
+Education
+B.Eng. Computer Engineering, State University, 2012 – 2016
+Certifications
+Certified Kubernetes Administrator by CNCF 2023
+Projects
+Developer Portal
+- Built a Backstage plugin for service ownership.
+Technologies
+Languages: Go, Python, TypeScript
+Platforms: Kubernetes, AWS, PostgreSQL
+Tools: Terraform, GitHub Actions, Grafana

@@ -1,0 +1,83 @@
+{
+  "overall": 49.0,
+  "raw_overall": 65.0,
+  "band": "weak",
+  "gated": true,
+  "gate_threshold": 0.5,
+  "gate_cap": 49.0,
+  "by_category": {
+    "certification": 100.0,
+    "experience": 100.0,
+    "skill": 12.5
+  },
+  "by_importance": {
+    "must_have": 50.0,
+    "nice_to_have": 87.5
+  },
+  "must_have_coverage": 0.3333,
+  "contributions": [
+    {
+      "requirement_id": "req-build-and-maintain-payment-apis-in-go",
+      "category": "experience",
+      "importance": "must_have",
+      "status": "met",
+      "weight": 3.0,
+      "coverage": 1.0,
+      "contribution": 3.0
+    },
+    {
+      "requirement_id": "req-experience-with-terraform-for-infrastructure-as-code",
+      "category": "skill",
+      "importance": "must_have",
+      "status": "not_met",
+      "weight": 3.0,
+      "coverage": 0.0,
+      "contribution": 0.0
+    },
+    {
+      "requirement_id": "req-must-be-authorized-to-work-in-the-eu",
+      "category": "other",
+      "importance": "must_have",
+      "status": "unknown",
+      "weight": 3.0,
+      "coverage": null,
+      "contribution": null
+    },
+    {
+      "requirement_id": "req-deploy-services-on-kubernetes-with-go",
+      "category": "skill",
+      "importance": "nice_to_have",
+      "status": "partially_met",
+      "weight": 1.0,
+      "coverage": 0.5,
+      "contribution": 0.5
+    },
+    {
+      "requirement_id": "req-own-postgresql-schema-migrations-with-zero-downtime",
+      "category": "experience",
+      "importance": "nice_to_have",
+      "status": "met",
+      "weight": 1.0,
+      "coverage": 1.0,
+      "contribution": 1.0
+    },
+    {
+      "requirement_id": "req-lead-mobile-onboarding-in-kotlin-for-100k-users",
+      "category": "experience",
+      "importance": "nice_to_have",
+      "status": "met",
+      "weight": 1.0,
+      "coverage": 1.0,
+      "contribution": 1.0
+    },
+    {
+      "requirement_id": "req-hold-an-aws-certification",
+      "category": "certification",
+      "importance": "nice_to_have",
+      "status": "met",
+      "weight": 1.0,
+      "coverage": 1.0,
+      "contribution": 1.0
+    }
+  ]
+}

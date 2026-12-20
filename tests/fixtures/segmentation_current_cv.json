@@ -1,0 +1,66 @@
+{
+  "candidate_name": "Rizaldi Habibie",
+  "sections": [
+    {"label": "Professional Summary", "kind": "summary", "start_line": 4, "end_line": 8},
+    {"label": "Professional Experience", "kind": "experience", "start_line": 9, "end_line": 118},
+    {"label": "Technologies and Languages", "kind": "technologies", "start_line": 119, "end_line": 122},
+    {"label": "Education and Certifications", "kind": "education", "start_line": 123, "end_line": 124},
+    {"label": "Certifications", "kind": "certifications", "start_line": 125, "end_line": 126},
+    {"label": "Projects", "kind": "projects", "start_line": 127, "end_line": 134}
+  ],
+  "experiences": [
+    {
+      "start_line": 10, "end_line": 25, "header_line": 10,
+      "title": "Fullstack Software Developer", "company": "POS Malaysia",
+      "start_date": "Nov 2024", "end_date": "Present",
+      "location": "Remote, Indonesia",
+      "section_label": "Professional Experience > POS Malaysia"
+    },
+    {
+      "start_line": 26, "end_line": 40, "header_line": 26,
+      "title": "Senior Software Engineer I (Mass Laid Off)", "company": "Careem",
+      "start_date": "April 2025", "end_date": "May 2026",
+      "location": "Remote, Indonesia",
+      "section_label": "Professional Experience > Careem"
+    },
+    {
+      "start_line": 41, "end_line": 49, "header_line": 41,
+      "title": "Fullstack Developer (Mass Laid Off)", "company": "ReturnKey",
+      "start_date": "Dec 2023", "end_date": "Nov 2024",
+      "location": "Remote, Indonesia",
+      "section_label": "Professional Experience > ReturnKey"
+    },
+    {
+      "start_line": 50, "end_line": 64, "header_line": 50,
+      "title": "Backend Engineer (Mass Laid Off)", "company": "Hijra Bank",
+      "start_date": "Sept 2022", "end_date": "Sept 2023",
+      "location": "Remote, Indonesia",
+      "section_label": "Professional Experience > Hijra Bank"
+    },
+    {
+      "start_line": 65, "end_line": 72, "header_line": 65,
+      "title": "Backend Engineer (Mass Laid Off)", "company": "Traveloka",
+      "start_date": "March 2022", "end_date": "Sept 2022",
+      "location": "Hybrid, Indonesia",
+      "section_label": "Professional Experience > Traveloka"
+    },
+    {
+      "start_line": 73, "end_line": 96, "header_line": 73,
+      "title": "Software Developer", "company": "PT Eluon Indonesia",
+      "start_date": "June 2018", "end_date": "March 2022",
+      "location": "Remote, Indonesia",
+      "section_label": "Professional Experience > PT Eluon Indonesia"
+    },
+    {
+      "start_line": 97, "end_line": 118, "header_line": 97,
+      "title": "Full Stack Software Developer", "company": "PT Pura Nusapersada",
+      "start_date": "June 2016", "end_date": "June 2018",
+      "location": "Kudus, Indonesia",
+      "section_label": "Professional Experience > PT Pura Nusapersada"
+    }
+  ],
+  "source_file": "cv_normalized_rizaldi-habibie.txt",
+  "path_used": "ai",
+  "fallback_reason": null,
+  "warnings": []
+}

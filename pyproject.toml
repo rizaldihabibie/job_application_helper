@@ -1,0 +1,16 @@
+[project]
+name = "ai-job-automation"
+version = "0.1.0"
+description = "Tools for preparing job applications"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ollama>=0.6.2",
+    "pydantic>=2.13.5",
+    "pypdf>=6.17.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]

@@ -1,0 +1,139 @@
+[
+  {
+    "key": "northwind-systems-2021:Designed a multi-tenant metrics pipeline handling 2M events per minute.",
+    "experience_id": "northwind-systems-2021",
+    "company": "Northwind Systems",
+    "title": "Staff Software Engineer",
+    "responsibility": {
+      "description": "Designed a multi-tenant metrics pipeline handling 2M events per minute.",
+      "evidence": []
+    },
+    "semantics": {
+      "skills": [
+        "Distributed Systems",
+        "Observability"
+      ],
+      "technologies": [],
+      "achievement": [],
+      "themes": [
+        "Observability",
+        "Scalability"
+      ]
+    }
+  },
+  {
+    "key": "northwind-systems-2021:Led a team of four engineers and mentored two interns.",
+    "experience_id": "northwind-systems-2021",
+    "company": "Northwind Systems",
+    "title": "Staff Software Engineer",
+    "responsibility": {
+      "description": "Led a team of four engineers and mentored two interns.",
+      "evidence": []
+    },
+    "semantics": {
+      "skills": [
+        "Engineering Leadership",
+        "Mentoring"
+      ],
+      "technologies": [],
+      "achievement": [],
+      "themes": [
+        "Leadership",
+        "Team Development"
+      ]
+    }
+  },
+  {
+    "key": "northwind-systems-2021:Reduced infrastructure cost by 18% through workload consolidation.",
+    "experience_id": "northwind-systems-2021",
+    "company": "Northwind Systems",
+    "title": "Staff Software Engineer",
+    "responsibility": {
+      "description": "Reduced infrastructure cost by 18% through workload consolidation.",
+      "evidence": []
+    },
+    "semantics": {
+      "skills": [
+        "Cost Optimization",
+        "Infrastructure Engineering"
+      ],
+      "technologies": [],
+      "achievement": [
+        "Reduced infrastructure cost by 18%"
+      ],
+      "themes": [
+        "Cost Efficiency",
+        "Infrastructure"
+      ]
+    }
+  },
+  {
+    "key": "contoso-cloud-2018:Built a self-service deployment platform used by 40 teams.",
+    "experience_id": "contoso-cloud-2018",
+    "company": "Contoso Cloud",
+    "title": "Senior Software Engineer",
+    "responsibility": {
+      "description": "Built a self-service deployment platform used by 40 teams.",
+      "evidence": []
+    },
+    "semantics": {
+      "skills": [
+        "Platform Engineering",
+        "Developer Experience"
+      ],
+      "technologies": [],
+      "achievement": [
+        "Platform used by 40 teams"
+      ],
+      "themes": [
+        "Developer Platform"
+      ]
+    }
+  },
+  {
+    "key": "contoso-cloud-2018:Migrated 120 services from VMs to Kubernetes.",
+    "experience_id": "contoso-cloud-2018",
+    "company": "Contoso Cloud",
+    "title": "Senior Software Engineer",
+    "responsibility": {
+      "description": "Migrated 120 services from VMs to Kubernetes.",
+      "evidence": []
+    },
+    "semantics": {
+      "skills": [
+        "Cloud Migration",
+        "Containerization"
+      ],
+      "technologies": [
+        "Kubernetes"
+      ],
+      "achievement": [
+        "Migrated 120 services"
+      ],
+      "themes": [
+        "Cloud Migration"
+      ]
+    }
+  },
+  {
+    "key": "fabrikam-data-2016:Developed ETL jobs for a retail analytics warehouse.",
+    "experience_id": "fabrikam-data-2016",
+    "company": "Fabrikam Data",
+    "title": "Software Engineer",
+    "responsibility": {
+      "description": "Developed ETL jobs for a retail analytics warehouse.",
+      "evidence": []
+    },
+    "semantics": {
+      "skills": [
+        "ETL Development",
+        "Data Engineering"
+      ],
+      "technologies": [],
+      "achievement": [],
+      "themes": [
+        "Data Engineering"
+      ]
+    }
+  }
+]

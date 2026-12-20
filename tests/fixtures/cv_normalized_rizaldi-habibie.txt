@@ -1,0 +1,134 @@
+Rizaldi Habibie
+Semarang, Indonesia | rizaldihabibie28@gmail.com | +6281390101044 | github.com/rizaldihabibie | linkedin.com/in/rizaldihabibie |
+https://portofolio.rizaldihabibie.workers.dev/
+Professional Summary
+Senior Software Engineer with 9+ years of experience building scalable backend systems across telecom, fintech, logistics, and
+manufacturing industries. Proven track record in system integration, identity and access management (OAuth2), and distributed systems,
+with hands-on experience in Java (SpringBoot), Go, and cloud platforms. Strong background in modernizing legacy systems, improving
+system reliability, and delivering business-critical solutions in production environments.
+Professional Experience
+Fullstack Software Developer POS Malaysia Nov 2024–Present
+Remote, Indonesia
+Pos Malaysia Berhad is a postal delivery service in Malaysia
+● Maintained and enhanced enterprise integration services built on Apache Camel (ESB), supporting communication between multiple
+internal systems.
+● Developed and maintained backend services for a vehicle tax and insurance renewal platform, enabling users to extend registrations
+through web-based applications.
+● Managed and customized an enterprise social platform (open-source, similar to eXo Platform), including integrating Keycloak for
+authentication and access control
+● Led the implementation and deep customization of WSO2 Identity Server (v7) as a centralized OAuth2 / identity provider across
+applications, standardizing authentication and authorization.
+● Built a custom user registration portal (Vue.js + Go) integrated with WSO2, enabling seamless onboarding and identity management
+for internal and external users.
+● Initiated and contributed to the migration of integration services from Apache Camel (Java) to Go, improving system performance,
+simplifying architecture, and reducing operational overhead.
+● Tech stack: Java, Go, SpringBoot, Apache Camel, WSO2, Vue.js, AWS, Keycloak, Exo Platform, GitLab, New Relic
+Senior Software Engineer I (Mass Laid Off) Careem April 2025–May 2026
+Remote, Indonesia
+Careem is a leading "super app" in the Middle East, North Africa, and Pakistan (MENAP) that simplifies daily life by offering ride-hailing,
+food/grocery delivery, and digital payments in one app.
+● Contributed to backend systems in the Care Resolution domain, supporting customer and captain dispute handling across multiple
+verticals (ride, bike, food delivery, logistics).
+● Built and enhanced backend services powering Apollo, an internal dispute resolution platform used by support agents.
+● Developed APIs and services to provide real-time customer, order, and contextual data to Apollo widgets, improving agent efficiency
+and resolution accuracy.
+● Integrated systems with Zendesk (ticketing) and Genesys (call center) to unify dispute intake across channels.
+● Implemented workflow-driven resolution flows using Flowable, enabling dynamic forms, guided decision-making, and standardized
+resolution processes.
+● Collaborated with internal platform teams (e.g., Gearbox) to orchestrate disposition handling and workflow execution.
+● Focused on improving agent experience and resolution time through optimized backend performance and data delivery.
+● Tech stack: Kotlin, Spring Boot, REST APIs, Flowable, Zendesk, Genesys, Microservices, Angular
+Fullstack Developer (Mass Laid Off) ReturnKey Dec 2023–Nov 2024
+Remote, Indonesia
+ReturnKey is a retail company in Indonesia.
+● Developed and delivered end-to-end features across warehouse and in-store systems, enabling seamless integration of retail
+operations and improving overall business workflow efficiency.
+● Troubleshoot and resolve issues across frontend (React) and backend (SpringBoot) systems, improving application stability and
+ensuring reliable day-to-day operations.
+● Collaborated with cross-functional teams to implement business-critical features, aligning technical delivery with operational needs.
+● Tech stack : Kotlin, SpringBoot, ReactJS, PostgreSQL, Gitlab, TypeScript, DataDog
+Backend Engineer (Mass Laid Off) Hijra Bank Sept 2022–Sept 2023
+Remote, Indonesia
+Hijra is the world's first sharia challenger bank based in Indonesia, starting out in 2019 as a sharia-compliant peer-to-peer lending
+platform for SME financing
+● Designed and implemented enhancements to selfie verification for KYC, improving identity validation accuracy from 80% to 85%,
+contributing to higher onboarding success rates and reduced verification failures.
+● Integrated third-party identity validation services into the KYC pipeline, streamlining the onboarding process and improving user
+experience for new customer registrations.
+● Contributed to secure and compliant onboarding flows in a regulated fintech environment, supporting fraud prevention and
+adherence to KYC requirements.
+● Refactored and modernized legacy backend codebases, improving code maintainability, readability, and system stability, enabling
+faster feature development and reduced technical debt.
+● Collaborated with cross-functional teams (product, QA, and operations) to deliver reliable backend services supporting critical
+financial workflows.
+● Tech stack : Java, SpringBoot, PostgreSQL, Google Storage Service, Google Logs Explorer, GitHub, Grafana
+Backend Engineer (Mass Laid Off) Traveloka March 2022–Sept 2022
+Hybrid, Indonesia
+Traveloka is travel platform in Southeast Asia based in Indonesia
+● Built backend data processing functions to transform and aggregate data from a data lake, enabling analysts to efficiently access
+metrics for business insights.
+● Implemented data aggregation logic (e.g., counting, averaging) to support analytics workflows, ensuring reliable and consistent data
+delivery.
+● Tech stack : Scala, AWS, PostgreSQL
+Software Developer PT Eluon Indonesia June 2018–March 2022
+Remote, Indonesia
+Eluon Indonesia is one of subsidiaries of Eluon Corp is a Telecommunication Solution Company that has been deployed solutions in many
+countries
+● Researched and introduced Apache Kafka, Docker, and Kubernetes into the engineering workflow, enabling the company to adopt
+scalable, containerized architectures and contributing to winning new client projects worth multi-million Rupiah contracts.
+● Designed and developed high-throughput backend systems for telecom and digital advertising use cases, including SMS broadcast,
+ringback tone processing, and DPI-based monitoring, supporting large-scale message and data processing.
+● Enhanced existing platforms such as SMS Broadcast, NSP Search, and DPI monitoring systems, improving system reliability,
+performance, and operational visibility.
+● Built and maintained multiple internal and client-facing applications, including:
+Mobile apps (e.g., GooNU – Islamic utility app with prayer time and location features)
+Web applications (React-based chatbot module)
+Backend services (SpringBoot APIs, data processing tools)
+● Developed data processing and automation tools (e.g., WAV processing, data mappers, image downloaders), improving efficiency in
+handling media and telecom-related workloads.
+● Conducted extensive technical research and prototyping across a wide range of domains, including distributed systems (Redis Cluster,
+PgPool), device integration, biometric validation, streaming, and telecom protocols, accelerating solution delivery for client
+requirements.
+● Integrated hardware and telecom-related systems (e.g., scanner devices, MSISDN retrieval, biometric signature tools), enabling
+seamless interaction between software platforms and external devices.
+● Contributed to ad-tech and content compliance solutions, including Brand Safety filtering to block restricted advertising categories in
+accordance with regional regulations.
+● Tech stack : Java, SpringBoot, MySQL, Oracle, Kafka, Redis, Kubernetes, Docker, Android
+Full Stack Software Developer PT Pura Nusapersada June 2016–June 2018
+Kudus, Indonesia
+Pura Nusapersada is one of subsidiaries of Pura Group Indonesia is a printing manufacturer specialized in printing security excise stamps.
+● Designed and built end-to-end production support systems covering scheduling, inventory, reporting, and asset management,
+replacing manual and Excel-based workflows across a security printing factory.
+● Implemented a barcode generation and printing system to uniquely identify final products in fixed batches, eliminating manual
+counting and significantly reducing human error in production and warehouse handovers.
+● Developed machine working card and reporting systems to standardize production planning (machine hours, shifts, material usage),
+enabling supervisors to monitor output, waste, and efficiency per batch.
+● Built a raw material (foil) tracking system to record delivery, usage, returns, and waste, improving material traceability and supporting
+production audits for excise stamp manufacturing.
+● Integrated custom IoT devices for room temperature monitoring and production logging, providing per-batch data visibility to
+operators, supervisors, management, and security teams.
+● Created excise stamp validation applications (Android and Windows) integrating hologram identification devices, improving
+counterfeit detection, device calibration accuracy, and security verification processes.
+● Developed a centralized data resource API, reducing direct database access across applications, minimizing data duplication, and
+improving maintainability and data consistency.
+● Delivered automated report generation for production output, material consumption, and waste, replacing manual Excel reporting
+and improving audit readiness.
+● Built internal HR and asset management tools, including employee activity tracking, warning reports, and asset depreciation
+management, increasing operational transparency and administrative efficiency.
+● Tech stack : Java, SpringBoot, MySQL, Oracle, CodeIgniter 2, Javascript, Bootstrap, JQuery
+Technologies and Languages
+● Languages: Java, Javascript, PHP, Scala, Kotlin, TypeScript
+● Technologies: MySQL, Postgres, AWS, Git, Apache Kafka, Docker, Kubernetes, GCP, SpringBoot, CodeIgniter, Hibernate, Redis, ReactJS
+● Others: Design Patterns, Restful API, Microservices, Monolith, Linux Fundamentals, NestJs, NodeJs
+Education and Certifications
+● B.Sc. Computer Software Engineering, Diponegoro University, Indonesia. 2010–2015
+Certifications
+● Certifications and Courses - in Java Programming by Oracle Academy 2015
+Projects
+● Building Materials Online Store
+an online shop that sells construction and building materials, tools, and supplies for home improvement, repairs, and construction
+projects.
+Tech stack : NodeJs, CodeIgniter 2, MySQL
+● Islamic Book Online Store
+an online book shop that sells islamic books
+Tech stack : CodeIgniter 2, MySQL

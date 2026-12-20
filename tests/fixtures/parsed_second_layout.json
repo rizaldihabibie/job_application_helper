@@ -1,0 +1,302 @@
+{
+  "source_file": "cv_second_layout.txt",
+  "candidate_name": "Jordan Lee",
+  "path_used": "ai",
+  "fallback_reason": null,
+  "warnings": [
+    "extended trailing 'Technologies' end_line 27 -> 28"
+  ],
+  "sections": [
+    {
+      "label": "Summary",
+      "kind": "summary",
+      "start_line": 3,
+      "end_line": 4
+    },
+    {
+      "label": "Work History",
+      "kind": "experience",
+      "start_line": 5,
+      "end_line": 17
+    },
+    {
+      "label": "Education",
+      "kind": "education",
+      "start_line": 18,
+      "end_line": 19
+    },
+    {
+      "label": "Certifications",
+      "kind": "certifications",
+      "start_line": 20,
+      "end_line": 21
+    },
+    {
+      "label": "Projects",
+      "kind": "projects",
+      "start_line": 22,
+      "end_line": 24
+    },
+    {
+      "label": "Technologies",
+      "kind": "technologies",
+      "start_line": 25,
+      "end_line": 28
+    }
+  ],
+  "experiences": [
+    {
+      "id": "northwind-systems-2021",
+      "title": "Staff Software Engineer",
+      "company": "Northwind Systems",
+      "start_date": "01/2021",
+      "end_date": "03/2024",
+      "location": "Seattle, WA",
+      "section_label": "Work History > Northwind Systems",
+      "company_description": "Northwind Systems is an observability platform company",
+      "start_line": 6,
+      "end_line": 11,
+      "raw_text": "Staff Software Engineer Northwind Systems 01/2021 – 03/2024\nSeattle, WA\nNorthwind Systems is an observability platform company\n- Designed a multi-tenant metrics pipeline handling 2M events per minute.\n- Led a team of four engineers and mentored two interns.\n- Reduced infrastructure cost by 18% through workload consolidation.",
+      "responsibilities": [
+        {
+          "id": "northwind-systems-2021-r01",
+          "description": "Designed a multi-tenant metrics pipeline handling 2M events per minute.",
+          "evidence": [
+            {
+              "source": "cv",
+              "source_file": "cv_second_layout.txt",
+              "section": "Work History > Northwind Systems",
+              "original_text": "- Designed a multi-tenant metrics pipeline handling 2M events per minute."
+            }
+          ]
+        },
+        {
+          "id": "northwind-systems-2021-r02",
+          "description": "Led a team of four engineers and mentored two interns.",
+          "evidence": [
+            {
+              "source": "cv",
+              "source_file": "cv_second_layout.txt",
+              "section": "Work History > Northwind Systems",
+              "original_text": "- Led a team of four engineers and mentored two interns."
+            }
+          ]
+        },
+        {
+          "id": "northwind-systems-2021-r03",
+          "description": "Reduced infrastructure cost by 18% through workload consolidation.",
+          "evidence": [
+            {
+              "source": "cv",
+              "source_file": "cv_second_layout.txt",
+              "section": "Work History > Northwind Systems",
+              "original_text": "- Reduced infrastructure cost by 18% through workload consolidation."
+            }
+          ]
+        }
+      ],
+      "technologies": [],
+      "field_sources": {
+        "start_date": "deterministic",
+        "end_date": "deterministic",
+        "location": "deterministic",
+        "title": "deterministic",
+        "company": "deterministic",
+        "responsibilities": "generic"
+      }
+    },
+    {
+      "id": "contoso-cloud-2018",
+      "title": "Senior Software Engineer",
+      "company": "Contoso Cloud",
+      "start_date": "06/2018",
+      "end_date": "12/2020",
+      "location": "Remote",
+      "section_label": "Work History > Contoso Cloud",
+      "company_description": null,
+      "start_line": 12,
+      "end_line": 15,
+      "raw_text": "Senior Software Engineer Contoso Cloud 06/2018 – 12/2020\nRemote\n- Built a self-service deployment platform used by 40 teams.\n- Migrated 120 services from VMs to Kubernetes.",
+      "responsibilities": [
+        {
+          "id": "contoso-cloud-2018-r01",
+          "description": "Built a self-service deployment platform used by 40 teams.",
+          "evidence": [
+            {
+              "source": "cv",
+              "source_file": "cv_second_layout.txt",
+              "section": "Work History > Contoso Cloud",
+              "original_text": "- Built a self-service deployment platform used by 40 teams."
+            }
+          ]
+        },
+        {
+          "id": "contoso-cloud-2018-r02",
+          "description": "Migrated 120 services from VMs to Kubernetes.",
+          "evidence": [
+            {
+              "source": "cv",
+              "source_file": "cv_second_layout.txt",
+              "section": "Work History > Contoso Cloud",
+              "original_text": "- Migrated 120 services from VMs to Kubernetes."
+            }
+          ]
+        }
+      ],
+      "technologies": [],
+      "field_sources": {
+        "start_date": "deterministic",
+        "end_date": "deterministic",
+        "location": "deterministic",
+        "company": "ai",
+        "title": "ai",
+        "responsibilities": "generic"
+      }
+    },
+    {
+      "id": "fabrikam-data-2016",
+      "title": "Software Engineer",
+      "company": "Fabrikam Data",
+      "start_date": "07/2016",
+      "end_date": "05/2018",
+      "location": null,
+      "section_label": "Work History > Fabrikam Data",
+      "company_description": null,
+      "start_line": 16,
+      "end_line": 17,
+      "raw_text": "Software Engineer Fabrikam Data 07/2016 – 05/2018\n- Developed ETL jobs for a retail analytics warehouse.",
+      "responsibilities": [
+        {
+          "id": "fabrikam-data-2016-r01",
+          "description": "Developed ETL jobs for a retail analytics warehouse.",
+          "evidence": [
+            {
+              "source": "cv",
+              "source_file": "cv_second_layout.txt",
+              "section": "Work History > Fabrikam Data",
+              "original_text": "- Developed ETL jobs for a retail analytics warehouse."
+            }
+          ]
+        }
+      ],
+      "technologies": [],
+      "field_sources": {
+        "start_date": "deterministic",
+        "end_date": "deterministic",
+        "location": "missing",
+        "company": "ai",
+        "title": "ai",
+        "responsibilities": "generic"
+      }
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Eng. Computer Engineering",
+      "institution": "State University",
+      "country": null,
+      "start_year": 2012,
+      "end_year": 2016,
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_second_layout.txt",
+          "section": "Education",
+          "original_text": "B.Eng. Computer Engineering, State University, 2012 – 2016"
+        }
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Kubernetes Administrator",
+      "issuer": "CNCF",
+      "year": 2023,
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_second_layout.txt",
+          "section": "Certifications",
+          "original_text": "Certified Kubernetes Administrator by CNCF 2023"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-developer-portal",
+      "name": "Developer Portal",
+      "description": "Built a Backstage plugin for service ownership.",
+      "technologies": [],
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_second_layout.txt",
+          "section": "Projects",
+          "original_text": "Developer Portal\n- Built a Backstage plugin for service ownership."
+        }
+      ]
+    }
+  ],
+  "technology_groups": [
+    {
+      "label": "Languages",
+      "items": [
+        "Go",
+        "Python",
+        "TypeScript"
+      ],
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_second_layout.txt",
+          "section": "Technologies",
+          "original_text": "Languages: Go, Python, TypeScript"
+        }
+      ]
+    },
+    {
+      "label": "Platforms",
+      "items": [
+        "Kubernetes",
+        "AWS",
+        "PostgreSQL"
+      ],
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_second_layout.txt",
+          "section": "Technologies",
+          "original_text": "Platforms: Kubernetes, AWS, PostgreSQL"
+        }
+      ]
+    },
+    {
+      "label": "Tools",
+      "items": [
+        "Terraform",
+        "GitHub Actions",
+        "Grafana"
+      ],
+      "evidence": [
+        {
+          "source": "cv",
+          "source_file": "cv_second_layout.txt",
+          "section": "Technologies",
+          "original_text": "Tools: Terraform, GitHub Actions, Grafana"
+        }
+      ]
+    }
+  ],
+  "technologies": [
+    "Go",
+    "Python",
+    "TypeScript",
+    "Kubernetes",
+    "AWS",
+    "PostgreSQL",
+    "Terraform",
+    "GitHub Actions",
+    "Grafana"
+  ]
+}
