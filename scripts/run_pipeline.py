@@ -9,13 +9,16 @@ import time
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(PROJECT_ROOT))
+SCRIPTS_DIR = PROJECT_ROOT / "scripts"
+EXTRACTION_DIR = SCRIPTS_DIR / "cv" / "extraction"
+KNOWLEDGE_BASE_DIR = SCRIPTS_DIR / "cv" / "knowledge_base"
+for path in (PROJECT_ROOT, SCRIPTS_DIR, EXTRACTION_DIR, KNOWLEDGE_BASE_DIR):
+    if str(path) not in sys.path:
+        sys.path.insert(0, str(path))
 
 import config
 from extract_cv_text import extract_text_from_pdf
 from normalize_cv_text import normalize_text
-
-SCRIPTS_DIR = PROJECT_ROOT / "scripts"
 
 
 def run_stage(
@@ -190,7 +193,7 @@ def main() -> None:
         if should_segment(args.force_resegment):
             command = [
                 sys.executable,
-                SCRIPTS_DIR / "segment_experiences.py",
+                EXTRACTION_DIR / "segment_experiences.py",
                 "--cv",
                 config.CV_NORMALIZED_PATH,
             ]
@@ -209,7 +212,7 @@ def main() -> None:
             "Stage C2: materialize experiences",
             [
                 sys.executable,
-                SCRIPTS_DIR / "materialize_experiences.py",
+                EXTRACTION_DIR / "materialize_experiences.py",
             ],
             env,
         )
@@ -218,7 +221,7 @@ def main() -> None:
             "Stage D: extract semantics",
             [
                 sys.executable,
-                SCRIPTS_DIR / "extract_semantics.py",
+                EXTRACTION_DIR / "extract_semantics.py",
             ],
             env,
         )
@@ -227,7 +230,7 @@ def main() -> None:
             "Stage E: normalize semantics",
             [
                 sys.executable,
-                SCRIPTS_DIR / "normalize_semantics.py",
+                EXTRACTION_DIR / "normalize_semantics.py",
             ],
             env,
         )
@@ -237,7 +240,7 @@ def main() -> None:
             "Stage F: assemble knowledge base",
             [
                 sys.executable,
-                SCRIPTS_DIR / "build_knowledge_base.py",
+                KNOWLEDGE_BASE_DIR / "build_knowledge_base.py",
                 "--parsed",
                 config.PARSED_EXPERIENCES_PATH,
                 "--semantics",
@@ -252,7 +255,7 @@ def main() -> None:
             "Stage G: validate knowledge base",
             [
                 sys.executable,
-                SCRIPTS_DIR / "validate_knowledge_base.py",
+                KNOWLEDGE_BASE_DIR / "validate_knowledge_base.py",
                 "--kb",
                 staged_output,
                 "--parsed",

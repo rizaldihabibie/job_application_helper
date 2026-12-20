@@ -48,15 +48,25 @@ KB_PATH = FIXTURES / "kb_min.json"
 GENERATED_AT = "2026-11-30T00:00:00Z"
 
 
-def module_path(name: str) -> Path | None:
-    if name in {"config", "ids"}:
-        return SCRIPTS / f"{name}.py"
+MODULE_DIRS = (
+    SCRIPTS,
+    SCRIPTS / "job",
+    SCRIPTS / "cv" / "extraction",
+    SCRIPTS / "cv" / "knowledge_base",
+)
 
+
+def module_path(name: str) -> Path | None:
     if name.startswith("schemas."):
         return SCHEMAS / f"{name.split('.', 1)[1]}.py"
 
     if name.startswith("scripts."):
-        return SCRIPTS / f"{name.split('.', 1)[1]}.py"
+        name = name.split(".", 1)[1]
+
+    for directory in MODULE_DIRS:
+        candidate = directory / f"{name}.py"
+        if candidate.is_file():
+            return candidate
 
     return SCRIPTS / f"{name}.py"
 

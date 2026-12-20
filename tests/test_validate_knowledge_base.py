@@ -13,7 +13,13 @@ from validate_knowledge_base import (
 )
 
 FIXTURES = Path(__file__).parent / "fixtures"
-SCRIPT = Path(__file__).parent.parent / "scripts" / "validate_knowledge_base.py"
+SCRIPT = (
+    Path(__file__).parent.parent
+    / "scripts"
+    / "cv"
+    / "knowledge_base"
+    / "validate_knowledge_base.py"
+)
 SOURCE_FILE = "cv_normalized_alex-doe.txt"
 
 

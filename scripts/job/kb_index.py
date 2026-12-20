@@ -12,7 +12,16 @@ Every other citable entity already has a KB-assigned ID.
 
 from __future__ import annotations
 
+import sys
 from dataclasses import dataclass
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+SCRIPTS_DIR = Path(__file__).resolve().parents[1]
+EXTRACTION_DIR = SCRIPTS_DIR / "cv" / "extraction"
+for path in (PROJECT_ROOT, SCRIPTS_DIR, EXTRACTION_DIR):
+    if str(path) not in sys.path:
+        sys.path.insert(0, str(path))
 
 from ids import slugify
 from schemas.career import CareerKnowledgeBase, Certification, Education

@@ -6,7 +6,7 @@ from pathlib import Path
 
 from pypdf import PdfReader
 
-PROJECT_ROOT = Path(__file__).parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
 CV_PATH = PROJECT_ROOT / "data" / "raw" / "cv.pdf"
 OUTPUT_PATH = PROJECT_ROOT / "data" / "raw" / "cv_pdftotext.txt"
 
