@@ -8,7 +8,7 @@ step-by-step Phase 1 runbook.
 
 ## Pipeline
 
-`scripts/run_pipeline.py` runs the staged pipeline end to end:
+`scripts/run_build_kb.py` runs the staged pipeline end to end:
 
 1. Extract CV text from the PDF.
 2. Normalize the text (`cv_normalized_<candidate>.txt`).
@@ -31,13 +31,13 @@ The default profile (`opencode-default`) is a placeholder until a Python-side
 OpenCode client exists. To run locally with Ollama:
 
 ```bash
-KB_PROFILE=ollama-omnicoder uv run python scripts/run_pipeline.py
+KB_PROFILE=ollama-omnicoder uv run python scripts/run_build_kb.py
 ```
 
 Or pass the model explicitly:
 
 ```bash
-uv run python scripts/run_pipeline.py \
+uv run python scripts/run_build_kb.py \
   --model carstenuhlig/omnicoder-2-9b:latest \
   --provider ollama
 ```
@@ -67,7 +67,7 @@ works on normalized lines. The fallback is covered by tests against the real
 ## Retired extraction path
 
 The earlier single-call, whole-CV extraction scripts and prompts were removed
-during the post-M4 cleanup. `scripts/run_pipeline.py` is the only extraction
+during the post-M4 cleanup. `scripts/run_build_kb.py` is the only extraction
 pipeline; the corresponding design history remains in the plan documents.
 
 ## Job matching

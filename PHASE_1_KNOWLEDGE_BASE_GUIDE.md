@@ -37,13 +37,13 @@ Put the source CV at `data/raw/cv.pdf`.
 ## Run the pipeline
 
 ```bash
-KB_PROFILE=ollama-omnicoder uv run python scripts/run_pipeline.py
+KB_PROFILE=ollama-omnicoder uv run python scripts/run_build_kb.py
 ```
 
 Or pass the model explicitly:
 
 ```bash
-uv run python scripts/run_pipeline.py \
+uv run python scripts/run_build_kb.py \
   --model carstenuhlig/omnicoder-2-9b:latest \
   --provider ollama
 ```
