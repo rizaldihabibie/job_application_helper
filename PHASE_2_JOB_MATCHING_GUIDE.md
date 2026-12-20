@@ -47,7 +47,7 @@ uv run python scripts/validate_knowledge_base.py
 ## Run the pipeline
 
 ```bash
-KB_PROFILE=ollama-omnicoder uv run python scripts/run_match.py \
+KB_PROFILE=ollama-omnicoder uv run python scripts/run_build_kb.py \
   --jd path/to/job.txt \
   --slug backend-engineer
 ```
@@ -55,7 +55,7 @@ KB_PROFILE=ollama-omnicoder uv run python scripts/run_match.py \
 Use `--text` instead of `--jd` for pasted text:
 
 ```bash
-KB_PROFILE=ollama-omnicoder uv run python scripts/run_match.py \
+KB_PROFILE=ollama-omnicoder uv run python scripts/run_build_kb.py \
   --text "We are hiring a backend engineer..." \
   --slug backend-engineer
 ```
@@ -63,7 +63,7 @@ KB_PROFILE=ollama-omnicoder uv run python scripts/run_match.py \
 Or pass the model explicitly:
 
 ```bash
-uv run python scripts/run_match.py \
+uv run python scripts/run_build_kb.py \
   --jd path/to/job.txt \
   --model carstenuhlig/omnicoder-2-9b:latest \
   --provider ollama
@@ -186,7 +186,7 @@ the inputs or rerun the pipeline.
 
 ## Acceptance checklist
 
-- [ ] `run_match.py` exits 0 and prints the summary.
+- [ ] `run_build_kb.py` exits 0 and prints the summary.
 - [ ] `candidate` matches the KB profile.
 - [ ] Every requirement has exactly one assessment.
 - [ ] Every cited KB node ID resolves and its `supporting_text` is real evidence.

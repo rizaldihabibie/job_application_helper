@@ -72,7 +72,7 @@ pipeline; the corresponding design history remains in the plan documents.
 
 ## Job matching
 
-`scripts/run_match.py` runs the job-matching pipeline end to end:
+`scripts/run_build_kb.py` runs the job-matching pipeline end to end:
 
 1. Normalize a job description to `data/jobs/<job-slug>.txt` (J0).
 2. Extract requirements with Python-owned IDs and verbatim JD excerpts (J1).
@@ -81,7 +81,7 @@ pipeline; the corresponding design history remains in the plan documents.
 5. Render `data/reports/<candidate>_<job>_match_report.json` and `.md` (J4).
 
 ```bash
-KB_PROFILE=ollama-omnicoder uv run python scripts/run_match.py \
+KB_PROFILE=ollama-omnicoder uv run python scripts/run_build_kb.py \
   --jd path/to/job.txt \
   --slug backend-engineer
 ```
